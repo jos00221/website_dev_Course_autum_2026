@@ -54,3 +54,26 @@ section {
     padding: 20px;
     text-align: center;
 }
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+.responsive-box {
+    padding: 20px;
+    text-align: center;
+    background-color: lightseagreen;
+}
+
+@media (max-width: 600px) {
+    .responsive-box {
+        background-color: lightcoral;
+    }
+}
