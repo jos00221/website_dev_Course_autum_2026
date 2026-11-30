@@ -40,3 +40,41 @@
         background-color: lightblue;
       }
     }
+    .responsive-nav .nav-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.responsive-nav .menu-toggle {
+    display: none;
+}
+
+.responsive-nav {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+     .responsive-nav .nav-list.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .responsive-nav .menu-toggle {
+        display: block;
+    }
+}
+#contact {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+footer {
+    font-size: 12px;
+    text-align: left;
+    padding: 5px;
+}
+html {
+    scroll-behavior: smooth;
+}
